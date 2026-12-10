@@ -1,4 +1,4 @@
-# 🚀 When AI Disagrees: Detecting Noisy Labels in Image Classification
+# When AI Disagrees: Detecting Noisy Labels in Image Classification
 
 ### A 4-week journey from neural networks to a mini research project
 
@@ -16,7 +16,7 @@ Congratulations, you're officially learning machine learning.
 
 ---
 
-# 🎯 1. What are we trying to build?
+#  1. What are we trying to build?
 
 Imagine a dataset containing thousands of images, each with a label.
 
@@ -43,9 +43,9 @@ One important distinction: model disagreement does not automatically prove that 
 
 ---
 
-# 📅 2. The Four-Week Roadmap
+#  2. The Four-Week Roadmap
 
-# WEEK 1 — Neural Network Foundations 🧠
+# WEEK 1 — Neural Network Foundations 
 
 **Theme: Understand what's happening inside the black box.**
 
@@ -73,8 +73,6 @@ https://playground.tensorflow.org/#activation=tanh&batchSize=10&dataset=circle&r
 [Building a Neural Network FROM SCRATCH — NumPy and Math](https://www.youtube.com/watch?v=w8yWXqWQYmU&t=1333s)
 
 This is an important resource because it helps you understand the mathematics and implementation behind a neural network without relying on TensorFlow or PyTorch to do everything.
-
-### 🛠️ Mini-project: Build a Neural Network from Scratch
 
 Using NumPy:
 
@@ -121,12 +119,9 @@ A neural network that runs is not necessarily a good neural network. Now we lear
 | 37 | RMSProp | [Watch](https://www.youtube.com/playlist?list=PLKnIA16_RmvYuZauWaPlRTC54KxSNLtNn&index=37) |
 | 38 | Adam | [Watch](https://www.youtube.com/playlist?list=PLKnIA16_RmvYuZauWaPlRTC54KxSNLtNn&index=38) |
 
-### 🛠️ Mini-project: The Optimiser Showdown
-
 Take a neural network and train it using different optimisation algorithms.
 
 Compare:
-
 - SGD
 - SGD with Momentum
 - AdaGrad
@@ -142,7 +137,7 @@ Investigate:
 
 Also experiment with dropout and batch normalisation.
 
-Plot training and validation loss so you can actually SEE what's happening.
+PLOT training and validation loss so you can actually SEE what's happening.
 
 **By the end of Week 2:** You should understand what optimisers do and why different training techniques exist.
 
