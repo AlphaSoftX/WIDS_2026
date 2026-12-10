@@ -39,7 +39,7 @@ By the end, we'll aim to build a pipeline that:
 5. Ranks potentially suspicious samples.
 6. Evaluates how effectively we can identify noisy labels.
 
-One important distinction: model disagreement does not automatically prove that a label is incorrect. Models can make mistakes too. Understanding this is part of the research.
+One important distinction: model disagreement does not automatically prove that a label is incorrect. Models can make mistakes too. Understanding this is part of the research. We are not going to be following random videos. This is a STRUCTURED guide, and I believe one of the best you'll come across your journey in Deep Learning.
 
 ---
 
@@ -51,7 +51,8 @@ One important distinction: model disagreement does not automatically prove that 
 
 ### CampusX — 100 Days of Deep Learning
 
-Watch these selected videos:
+Watch these selected videos: (many videos have an interactive website where you can play with neural networks, please play with it, and spend time there. They are there to help you visualize. My favourite one is this:
+https://playground.tensorflow.org/#activation=tanh&batchSize=10&dataset=circle&regDataset=reg-plane&learningRate=0.03&regularizationRate=0&noise=0&networkShape=4,2&seed=0.75407&showTestData=false&discretize=false&percTrainData=50&x=true&y=true&xTimesY=false&xSquared=false&ySquared=false&cosX=false&sinX=false&cosY=false&sinY=false&collectStats=false&problem=classification&initZero=false&hideText=false
 
 | Video | Topic | Link |
 |---|---|---|
@@ -89,10 +90,8 @@ You can refer to the CampusX projects, but try to understand and implement the i
 
 ### Deliverables
 
-- A working NumPy neural network implementation.
-- A notebook demonstrating training on a classification dataset.
 - An MNIST classification experiment.
-- Notes explaining forward propagation, loss, backpropagation and gradient descent.
+
 
 **By the end of Week 1:** You should understand how a neural network makes predictions and how its weights get updated when its predictions are wrong.
 
@@ -143,4 +142,225 @@ Investigate:
 
 Also experiment with dropout and batch normalisation.
 
-Plot training
+Plot training and validation loss so you can actually SEE what's happening.
+
+**By the end of Week 2:** You should understand what optimisers do and why different training techniques exist.
+
+---
+
+# WEEK 3 — Computer Vision, CNNs and ResNet 👁️
+
+**Theme: Teaching neural networks to understand images.**
+
+Now we move from ordinary numerical data to images.
+
+### CampusX — 100 Days of Deep Learning
+
+| Video | Topic | Link |
+|---|---|---|
+| 40 | Introduction to CNNs | [Watch](https://www.youtube.com/playlist?list=PLKnIA16_RmvYuZauWaPlRTC54KxSNLtNn&index=40) |
+| 41 | CNNs and the Visual Cortex | [Watch](https://www.youtube.com/playlist?list=PLKnIA16_RmvYuZauWaPlRTC54KxSNLtNn&index=41) |
+| 42 | Convolution Operation | [Watch](https://www.youtube.com/watch?v=cgJx3GvQ5y8) |
+| 43 | Padding and Strides | [Watch](https://www.youtube.com/playlist?list=PLKnIA16_RmvYuZauWaPlRTC54KxSNLtNn&index=43) |
+| 44 | Pooling Layers | [Watch](https://www.youtube.com/playlist?list=PLKnIA16_RmvYuZauWaPlRTC54KxSNLtNn&index=44) |
+| 45 | LeNet-5 Architecture | [Watch](https://www.youtube.com/playlist?list=PLKnIA16_RmvYuZauWaPlRTC54KxSNLtNn&index=45) |
+| 46 | CNN vs ANN | [Watch](https://www.youtube.com/playlist?list=PLKnIA16_RmvYuZauWaPlRTC54KxSNLtNn&index=46) |
+| 47–48 | Backpropagation in CNNs | [Watch playlist](https://www.youtube.com/playlist?list=PLKnIA16_RmvYuZauWaPlRTC54KxSNLtNn) |
+| 49 | Cat vs Dog Image Classification Project | [Watch](https://www.youtube.com/playlist?list=PLKnIA16_RmvYuZauWaPlRTC54KxSNLtNn&index=49) |
+
+### Additional resources — ResNet
+
+These are separate from the CampusX playlist.
+
+1. [Residual Networks (ResNet) — Explainer](https://www.youtube.com/watch?v=w1UsKanMatM&t=6s)
+2. [ResNet from Scratch](https://www.youtube.com/watch?v=DkNIBBBvcPs&t=1705s)
+
+Pay particular attention to skip connections and why they help train deeper networks.
+
+### Additional learning resource — PyTorch
+
+[Official PyTorch Tutorials](https://pytorch.org/tutorials/)
+
+Get comfortable with tensors, datasets, data loaders, model definitions, loss functions and training loops.
+
+### 🛠️ Mini-project: Build an Image Classifier 
+
+Your task is to build and train a CNN.
+
+1. Understand image representation: pixels, RGB channels and tensors.
+2. Load and preprocess an image dataset.
+3. Build a CNN using PyTorch.
+4. Train it on CIFAR-10 or the Cat vs Dog dataset.
+5. Evaluate its performance.
+6. Explore ResNet and residual connections.
+
+Try implementing a simple CNN yourself before relying on pretrained architectures.
+
+### Deliverables
+
+-Any classification project except Cat VS Dog
+
+**By the end of Week 3:** You should be able to take an image dataset, build a CNN and train an image classifier.
+
+---
+
+# WEEK 4 — CIFAR-10N and Noisy Label Detection 🔬
+
+**Theme: Bringing everything together.**
+
+Now we finally get to the actual research problem.
+
+### Additional resource — CIFAR-10N
+
+[CIFAR-10N Dataset Video](https://www.youtube.com/watch?v=OgriaU-OXdI&t=545s)
+
+### Important references
+
+- [CIFAR-N official project resources](https://noisylabels.com/)
+- [CIFAR-N GitHub repository](https://github.com/UCSC-REAL/cifar-10-100n)
+
+Understand how CIFAR-10N is structured, what the annotations represent and how noisy labels can be evaluated.
+
+### 🛠️ Final project: Detecting Noisy Labels using Model Disagreement
+
+Our workflow:
+
+**Step 1 — Understand the dataset**
+
+- Load CIFAR-10N.
+- Inspect images and labels.
+- Understand the different annotations.
+- Identify which labels can be used to evaluate noisy-label detection.
+
+**Step 2 — Train classification models**
+
+- Train multiple image classification models.
+- Save their predictions.
+- Compare predictions with the provided labels.
+
+**Step 3 — Calculate disagreement**
+
+- Identify samples where models disagree with the provided label.
+- Calculate disagreement scores.
+- Rank samples based on how suspicious their labels appear.
+
+**Step 4 — Evaluate**
+
+Use suitable metrics where reliable ground-truth noise information is available:
+
+- Precision
+- Recall
+- F1-score
+- AUROC
+
+**Step 5 — Analyse results**
+
+- Inspect samples flagged by the models.
+- Investigate cases where disagreement does not indicate an incorrect label.
+- Discuss limitations.
+- Compare model performance before and after an appropriate noisy-label filtering experiment.
+
+### Deliverables
+
+- CIFAR-10N loading and inspection notebook.
+- Model training code.
+- Prediction and disagreement calculation code.
+- Ranked list of potentially suspicious samples.
+- Evaluation metrics and plots.
+- Final notebook explaining methodology, results and limitations.
+
+**By the end of Week 4:** You should have a working end-to-end pipeline and be able to explain what it does, why it works and where it might fail.
+
+---
+
+# ⏳ 3. Workload — Don't Panic
+
+Here's the good news: **the workload is intentionally chill.**
+
+We're targeting approximately 7–9 hours per week, depending on how much you experiment.
+
+I'm deliberately giving you time to explore things beyond the lectures.
+
+Why?
+
+Because theoretical knowledge alone just doesn't make it.
+
+Watching someone implement a neural network and implementing one yourself are two VERY different experiences.
+
+I'd much rather you spend two hours understanding backpropagation and implementing it than watch another five videos without knowing what happened.
+
+A large portion of your time should go into:
+
+| Activity | What I expect |
+|---|---|
+| Learning | Watch lectures and understand concepts. |
+| Coding | Get comfortable with Python, NumPy and PyTorch. |
+| From-scratch implementation | Implement important concepts and networks yourself. |
+| Experimentation | Change parameters, test ideas and compare results. |
+| Notes | Explain concepts in your own words. |
+| Questions | Ask whenever something doesn't make sense. |
+
+**Please don't treat the video playlist as a Netflix watchlist.**
+
+The number of videos completed is not your progress metric.
+
+Your ability to implement, understand and experiment is.
+
+---
+
+# 🧰 4. Tools and Technologies
+
+We'll primarily work with:
+
+- Python
+- NumPy
+- Matplotlib
+- PyTorch
+- Jupyter Notebook / Google Colab
+- Git and GitHub
+
+You don't need to know all of these before starting. We'll learn what we need as we go.
+
+---
+
+# 📌 5. Ground Rules
+
+1. Don't blindly copy code. Understand what the important lines are doing.
+2. Implement things yourself, especially when the goal is to understand how something works.
+3. Experiment beyond the lectures.
+4. Maintain notes.
+5. Ask questions. No question is too basic.
+6. Don't hide your mistakes. Bugs and failed experiments are part of learning.
+7. Be consistent. A little progress every week beats a 12-hour coding marathon the night before submission.
+
+You are not expected to understand everything immediately. You are expected to make an honest attempt.
+
+---
+
+# 🏁 6. What You'll Have at the End
+
+By the end of four weeks, you should have:
+
+- Implemented a neural network from scratch using NumPy.
+- Understood forward propagation and backpropagation.
+- Experimented with optimisation algorithms.
+- Built and trained CNNs using PyTorch.
+- Explored ResNet and residual connections.
+- Worked with image classification datasets.
+- Understood label noise and CIFAR-10N.
+- Built a basic noisy-label detection pipeline.
+- Learned to analyse and communicate experimental results.
+
+---
+
+# 🎉 One Last Thing
+
+Don't worry if some concepts feel difficult at first. That's normal. I'm always available for help.
+
+You don't need to be an expert in deep learning before starting. The entire point is to learn it by doing it.
+
+Be curious. Experiment. Break things. Fix them. Ask questions.
+
+And please, for the love of gradient descent, don't just copy-paste code from ChatGPT and call it a day.
+
+**Let's build something cool. 🚀**
