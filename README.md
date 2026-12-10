@@ -95,7 +95,7 @@ You can refer to the CampusX projects, but try to understand and implement the i
 
 ---
 
-# WEEK 2 — Optimisation and Improving Neural Networks ⚙️
+# WEEK 2 — Optimisation and Improving Neural Networks 
 
 **Theme: Making neural networks learn better.**
 
@@ -143,7 +143,7 @@ PLOT training and validation loss so you can actually SEE what's happening.
 
 ---
 
-# WEEK 3 — Computer Vision, CNNs and ResNet 👁️
+# WEEK 3 — Computer Vision, CNNs and ResNet 
 
 **Theme: Teaching neural networks to understand images.**
 
@@ -199,7 +199,7 @@ Try implementing a simple CNN yourself before relying on pretrained architecture
 
 ---
 
-# WEEK 4 — CIFAR-10N and Noisy Label Detection 🔬
+# WEEK 4 — CIFAR-10N and Noisy Label Detection 
 
 **Theme: Bringing everything together.**
 
@@ -268,7 +268,7 @@ Use suitable metrics where reliable ground-truth noise information is available:
 
 ---
 
-# ⏳ 3. Workload — Don't Panic
+#  3. Workload — Don't Panic
 
 Here's the good news: **the workload is intentionally chill.**
 
@@ -303,7 +303,7 @@ Your ability to implement, understand and experiment is.
 
 ---
 
-# 🧰 4. Tools and Technologies
+#  4. Tools and Technologies
 
 We'll primarily work with:
 
@@ -318,7 +318,7 @@ You don't need to know all of these before starting. We'll learn what we need as
 
 ---
 
-# 📌 5. Ground Rules
+#  5. Ground Rules
 
 1. Don't blindly copy code. Understand what the important lines are doing.
 2. Implement things yourself, especially when the goal is to understand how something works.
@@ -332,7 +332,7 @@ You are not expected to understand everything immediately. You are expected to m
 
 ---
 
-# 🏁 6. What You'll Have at the End
+#  6. What You'll Have at the End
 
 By the end of four weeks, you should have:
 
@@ -348,7 +348,7 @@ By the end of four weeks, you should have:
 
 ---
 
-# 🎉 One Last Thing
+#  One Last Thing
 
 Don't worry if some concepts feel difficult at first. That's normal. I'm always available for help.
 
