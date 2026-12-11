@@ -14,6 +14,10 @@ There will be coding. There will be debugging. There will be errors that make ab
 
 Congratulations, you're officially learning machine learning.
 
+Python Video Playlist: 
+https://www.youtube.com/watch?v=t2_Q2BRzeEE&list=PL0--sAWljl5LEzNyN5Z4zlorThiIUYEV_ 
+(watch till lecture 5)
+
 ---
 
 #  1. What are we trying to build?
