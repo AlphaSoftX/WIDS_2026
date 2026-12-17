@@ -74,7 +74,7 @@ https://playground.tensorflow.org/#activation=tanh&batchSize=10&dataset=circle&r
 | 15 | Backpropagation — The What | [Watch](https://www.youtube.com/playlist?list=PLKnIA16_RmvYuZauWaPlRTC54KxSNLtNn&index=15) |
 | 16 | Backpropagation — The How | [Watch](https://www.youtube.com/playlist?list=PLKnIA16_RmvYuZauWaPlRTC54KxSNLtNn&index=16) |
 | 17 | Backpropagation — The Why | [Watch](https://www.youtube.com/playlist?list=PLKnIA16_RmvYuZauWaPlRTC54KxSNLtNn&index=17) |
-| 18 | MLP Memoization | [Watch](https://www.youtube.com/playlist?list=PLKnIA16_RmvYuZauWaPlRTC54KxSNLtNn&index=18) |
+
 
 ### Additional resource — MUST WATCH
 
