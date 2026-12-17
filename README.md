@@ -18,6 +18,10 @@ Python Video Playlist:
 https://www.youtube.com/watch?v=t2_Q2BRzeEE&list=PL0--sAWljl5LEzNyN5Z4zlorThiIUYEV_ 
 (watch till lecture 5)
 
+NumPy foundations:
+https://madewithml.com/courses/foundations/numpy/
+https://www.youtube.com/watch?v=Utgwk0r9Zq4&t=1038s
+
 ---
 
 #  1. What are we trying to build?
@@ -50,6 +54,8 @@ One important distinction: model disagreement does not automatically prove that 
 #  2. The Four-Week Roadmap
 
 # WEEK 1 — Neural Network Foundations 
+
+
 
 **Theme: Understand what's happening inside the black box.**
 
