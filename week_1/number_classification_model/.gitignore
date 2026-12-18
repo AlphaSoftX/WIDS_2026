@@ -1,12 +1,5 @@
-# python packages and cache
-.venv/
-__pycache__/
-
 # data
 /data_mnist/
-
-# formatter config
-/ruff.toml
 
 # trial images for manual testing
 /images

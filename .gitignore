@@ -1,0 +1,6 @@
+# python packages and cache
+.venv/
+__pycache__/
+
+# formatter config
+ruff.toml
