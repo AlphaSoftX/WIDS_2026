@@ -1,0 +1,7 @@
+torch
+ipykernel
+numpy
+matplotlib
+pandas
+optuna
+ipywidgets
